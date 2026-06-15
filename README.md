@@ -8,6 +8,7 @@ requests in the open.
 - 📖 **Documentation:** https://acid.juriclab.org/
 - 🐛 **Report a bug / request a feature:** https://github.com/mjuric/acid-issues/issues
 - 📦 **Install:** `pip install pyacid`
+- 📬 **Release announcements:** subscribe at https://buttondown.com/pyacid (low traffic — one email per release)
 
 There is no code here — please open an
 [issue](https://github.com/mjuric/acid-issues/issues) instead.
